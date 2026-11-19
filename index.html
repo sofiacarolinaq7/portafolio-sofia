@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#667436">
+  <meta name="description" content="Portafolio de Sofía Quintanilla: investigación experimental, análisis de datos, materiales y diseño.">
+  <title>Sofía Quintanilla — Portafolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido / Skip to content</a>
+  <div class="background-art" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#inicio" aria-label="Sofía Quintanilla — inicio">sq<span>✳</span></a>
+    <span class="header-note" data-i18n="header">un archivo de cosas que me dan curiosidad</span>
+    <div class="languages" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button><span>/</span>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+  <div class="portfolio-shell">
+    <nav class="folder-tabs" aria-label="Secciones / Sections" id="navigation"></nav>
+    <div class="folder">
+      <main id="main" tabindex="-1"></main>
+      <footer class="folder-footer">
+        <span class="footer-signature">Sofía Quintanilla <span aria-hidden="true">✦</span></span>
+        <label class="mode-control" for="formal-toggle">
+          <span data-i18n="formalPrompt">¿Algo más solemne?</span>
+          <input type="checkbox" id="formal-toggle" role="switch">
+          <span class="switch-track" aria-hidden="true"><span></span></span>
+          <span class="mode-caption" data-i18n="formalLabel">modo académico</span>
+        </label>
+      </footer>
+    </div>
+  </div>
+  <div class="outside-note" data-i18n="outside">hecho con curiosidad, papel y un poquito de caos</div>
+  <div id="tooltip" class="custom-tooltip" role="tooltip" hidden></div>
+  <noscript><p class="no-script">Activa JavaScript para explorar el portafolio. / Enable JavaScript to explore this portfolio.</p></noscript>
+</body>
+</html>
