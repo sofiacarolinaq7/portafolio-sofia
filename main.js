@@ -4,11 +4,11 @@
    Para añadir resultados a SP/TM: workInProgress:false y documents:[...].
    No incluyas la tesis o el paper de referencia como si fueran resultados propios. */
 const CONFIG = {
-  background:'assets/images/fondo.webp',
+  background:'',
   portrait:'assets/images/sofia.jpeg',
   cvPdf:'assets/pdfs/CV_Sofia_Carolina.pdf',
   email:'carolinasofia.1220@gmail.com',
-  linkedin:'https://www.linkedin.com/in/sofia-carolina-quintanilla-galindo/',
+  linkedin:'https://www.linkedin.com/in/sof%C3%ADa-carolina-quintanilla-galindo-07b5112b5/',
   instagram:'https://www.instagram.com/motoresdeideas.fsae/',
   github:''
 };
@@ -28,8 +28,8 @@ const PROJECTS = [
       "es": "Análisis de fallas y automatización de mediciones OBIRCH · imec",
       "en": "Failure analysis and OBIRCH measurement automation · imec"
     },
-    "color": "#c6c954",
-    "background": "#e8ebce",
+    "color": "#85d8ba",
+    "background": "#c7d5d0",
     "font": "Beautiful Maples",
     "motif": "waves",
     "icon": "chip",
@@ -66,8 +66,8 @@ const PROJECTS = [
       "en": "Building on the experimental work and routines developed in a master’s thesis, I have extended the Python automation and developed a graphical interface integrating test configuration, acquisition, preview and data organization. I assess measurement conditions, compare scans and analyze repeatability on GSLPIN photodetector structures. The goal is to obtain reproducible maps that help distinguish local responses and guide failure analysis; the interpretation of potential defects remains in progress."
     },
     "caption": {
-      "es": "Estructuras fotónicas, muestras y mapas de respuesta del proyecto.",
-      "en": "Photonic structures, samples and response maps from the project."
+      "es": "Collage de fotografías de espacios y exhibiciones de imec.",
+      "en": "A photo collage of imec spaces and exhibits."
     },
     "image": "assets/images/proyectos/silicon-photonics.webp",
     "image2": "",
@@ -77,7 +77,8 @@ const PROJECTS = [
     "wheelTitle": {
       "es": "Silicon Photonics",
       "en": "Silicon Photonics"
-    }
+    },
+    "accentInk": "#306f59"
   },
   {
     "id": "thermomigration",
@@ -93,8 +94,8 @@ const PROJECTS = [
       "es": "Caracterización experimental mediante OBIRCH · imec",
       "en": "Experimental characterization using OBIRCH · imec"
     },
-    "color": "#b6be7c",
-    "background": "#e8ebce",
+    "color": "#85d8ba",
+    "background": "#c7d5d0",
     "font": "Beautiful Maples",
     "motif": "lines",
     "icon": "interconnect",
@@ -131,8 +132,8 @@ const PROJECTS = [
       "en": "I have adapted the automated routines and graphical interface to the electrical response of the copper samples, focusing on constant-current measurements. I compare scan conditions and check signal reproducibility to build a consistent dataset. This methodology aims to facilitate comparison across structures and experimental conditions, and assess whether local contrast provides useful information about their condition. Data acquisition and validation are ongoing."
     },
     "caption": {
-      "es": "Estructuras de prueba y mediciones en interconexiones de cobre.",
-      "en": "Test structures and measurements on copper interconnects."
+      "es": "Collage de fotografías de espacios y exhibiciones de imec.",
+      "en": "A photo collage of imec spaces and exhibits."
     },
     "image": "assets/images/proyectos/thermomigration.webp",
     "image2": "",
@@ -142,7 +143,8 @@ const PROJECTS = [
     "wheelTitle": {
       "es": "Termomigración",
       "en": "Thermomigration"
-    }
+    },
+    "accentInk": "#306f59"
   },
   {
     "id": "biomimetica",
@@ -158,8 +160,8 @@ const PROJECTS = [
       "es": "Geometría inspirada en las aletas de la ballena jorobada · John Deere",
       "en": "Humpback-whale-inspired leading-edge geometry · John Deere"
     },
-    "color": "#ea9dae",
-    "background": "#f5dfe0",
+    "color": "#c134a3",
+    "background": "#dec9d8",
     "font": "Beautiful Maples",
     "motif": "waves",
     "icon": "whale",
@@ -186,12 +188,12 @@ const PROJECTS = [
       "en": "In a project carried out for John Deere, I studied the leading-edge tubercles of humpback whale flippers as inspiration for a wavy geometry. I modeled the proposal in SolidWorks while preserving the main dimensional and clearance constraints of the reference design."
     },
     "processHeading": {
-      "es": "Modelado y evaluación del flujo",
-      "en": "Modeling and flow evaluation"
+      "es": "Del concepto biomimético a un diseño adquirido",
+      "en": "From biomimetic concept to an acquired design"
     },
     "process": {
-      "es": "Las simulaciones de trayectorias permitieron comparar el transporte de partículas, la recirculación y las tendencias de presión con la geometría original. La comparación cualitativa sugiere una evacuación más organizada hacia los extremos y una distribución de carga más uniforme. Las posibles reducciones de desgaste y demanda de torque se plantean como beneficios por validar, no como mejoras cuantificadas.",
-      "en": "Flow-trajectory simulations enabled comparison of particle transport, recirculation and pressure trends against the original geometry. The qualitative comparison suggests more organized evacuation toward the tips and a more uniform load distribution. Potential reductions in wear and torque demand remain benefits to validate rather than quantified improvements."
+      "es": "Evalué la propuesta mediante simulaciones de trayectorias para comparar el transporte de partículas, la recirculación y las tendencias de presión con la geometría original. El diseño fue recibido favorablemente por John Deere, que decidió comprarlo. Esta página conserva una imagen general del proyecto; el informe técnico y los detalles del diseño no se comparten.",
+      "en": "I evaluated the proposal through flow-trajectory simulations, comparing particle transport, recirculation and pressure trends against the original geometry. John Deere responded positively to the design and purchased it. This page retains a general project image; the technical report and detailed design are not shared."
     },
     "caption": {
       "es": "Inspiración biológica, modelo CAD y comparación cualitativa de trayectorias.",
@@ -200,51 +202,40 @@ const PROJECTS = [
     "image": "assets/images/proyectos/biomimetica.webp",
     "image2": "",
     "image3": "",
-    "pdf": "assets/pdfs/biomimetica.pdf",
-    "documents": [
-      {
-        "id": "biomimetica",
-        "title": {
-          "es": "Informe del proyecto",
-          "en": "Project report"
-        },
-        "pages": 2,
-        "prefix": "assets/previews/biomimetica/page"
-      }
-    ],
+    "pdf": "",
     "wheelTitle": {
       "es": "Cuchillas biomiméticas",
       "en": "Biomimetic blades"
-    }
+    },
+    "noPdf": true,
+    "accentInk": "#8e2779"
   },
   {
-    "id": "ternium",
+    "id": "optimizacion",
     "short": {
-      "es": "Ternium",
-      "en": "Ternium"
+      "es": "Optimización",
+      "en": "Optimization"
     },
     "title": {
       "es": "Análisis de datos y optimización del recocido de acero",
       "en": "Steel annealing data analysis and optimization"
     },
     "family": {
-      "es": "Análisis estadístico e interfaz de exploración de procesos · Ternium",
-      "en": "Statistical analysis and process exploration interface · Ternium"
+      "es": "Análisis estadístico e interfaz de exploración de procesos",
+      "en": "Statistical analysis and process exploration interface"
     },
-    "color": "#e3b877",
-    "background": "#f5e5cc",
+    "color": "#5e6daf",
+    "background": "#c7d5d0",
     "font": "Betty",
     "motif": "dots",
     "icon": "chart",
     "tags": {
       "es": [
-        "Ternium",
         "Análisis de datos",
         "PCA",
         "Propiedades mecánicas"
       ],
       "en": [
-        "Ternium",
         "Data analysis",
         "PCA",
         "Mechanical properties"
@@ -270,15 +261,16 @@ const PROJECTS = [
       "es": "Visualizaciones del análisis y de la interfaz para explorar condiciones de recocido.",
       "en": "Analysis visualizations and the interface for exploring annealing conditions."
     },
-    "image": "assets/images/proyectos/ternium.webp",
+    "image": "assets/images/proyectos/optimizacion.webp",
     "image2": "",
     "image3": "",
     "pdf": "",
     "noPdf": true,
     "wheelTitle": {
-      "es": "Análisis de datos · Ternium",
-      "en": "Data analysis · Ternium"
-    }
+      "es": "Optimización",
+      "en": "Optimization"
+    },
+    "accentInk": "#4e5b96"
   },
   {
     "id": "camara-vacio",
@@ -294,8 +286,8 @@ const PROJECTS = [
       "es": "Propuesta de instrumentación para caracterización eléctrica de materiales",
       "en": "Instrumentation proposal for electrical materials characterization"
     },
-    "color": "#f99256",
-    "background": "#f9e6cc",
+    "color": "#8a6cad",
+    "background": "#dec9d8",
     "font": "Betty",
     "motif": "orbits",
     "icon": "vacuum",
@@ -342,7 +334,8 @@ const PROJECTS = [
     "wheelTitle": {
       "es": "Cámara de vacío",
       "en": "Vacuum chamber"
-    }
+    },
+    "accentInk": "#71528e"
   },
   {
     "id": "nanotubos",
@@ -358,8 +351,8 @@ const PROJECTS = [
       "es": "Electrospinning, pirólisis y deposición química de vapor",
       "en": "Electrospinning, pyrolysis and chemical vapor deposition"
     },
-    "color": "#d9828d",
-    "background": "#f0dce2",
+    "color": "#ed7a18",
+    "background": "#f0d095",
     "font": "Girls",
     "motif": "lines",
     "icon": "nanotube",
@@ -425,7 +418,8 @@ const PROJECTS = [
     "wheelTitle": {
       "es": "Nanotubos de carbono",
       "en": "Carbon nanotubes"
-    }
+    },
+    "accentInk": "#98490e"
   },
   {
     "id": "motores-de-ideas",
@@ -441,8 +435,8 @@ const PROJECTS = [
       "es": "Educación y divulgación científica con impacto social",
       "en": "Science education and outreach with social impact"
     },
-    "color": "#ffec8e",
-    "background": "#f5edc5",
+    "color": "#f8c12e",
+    "background": "#fdf096",
     "font": "Buttons",
     "motif": "dots",
     "icon": "bulb",
@@ -488,7 +482,8 @@ const PROJECTS = [
     "wheelTitle": {
       "es": "Motores de Ideas",
       "en": "Motores de Ideas"
-    }
+    },
+    "accentInk": "#735508"
   }
 ];
 const CAREER = [
@@ -498,10 +493,10 @@ const CAREER = [
       "es": "Prototipo de luminancia · Carrier",
       "en": "Luminance prototype · Carrier"
     },
-    "color": "#d9828d",
+    "color": "#85d8ba",
     "motif": "waves",
     "icon": "display",
-    "image": "",
+    "image": "assets/images/proyectos/ifi-carrier.webp",
     "text": {
       "es": "Desarrollé el hardware de un prototipo para medir luminancia en pantallas digitales: diseño de PCB, ensamble de componentes y diseño de una carcasa ergonómica para su uso.",
       "en": "I developed the hardware of a prototype for measuring digital-display luminance: PCB design, component assembly and an ergonomic enclosure."
@@ -513,10 +508,10 @@ const CAREER = [
       "es": "Telescopio newtoniano",
       "en": "Newtonian telescope"
     },
-    "color": "#f99256",
+    "color": "#93b8e0",
     "motif": "orbits",
     "icon": "telescope",
-    "image": "",
+    "image": "assets/images/proyectos/ifi-telescopio.webp",
     "text": {
       "es": "Mi contribución se centró en el diseño CAD y la selección de materiales, con criterios de manufactura. El proyecto conectó la óptica con la construcción y el uso de un prototipo funcional.",
       "en": "My contribution focused on CAD design and material selection with manufacturing in mind. The project connected optics with building and using a functional prototype."
@@ -525,10 +520,10 @@ const CAREER = [
   {
     "id": "mrl",
     "title": "Monterrey Rocket Lab",
-    "color": "#c6c954",
+    "color": "#8a6cad",
     "motif": "orbits",
     "icon": "rocket",
-    "image": "",
+    "image": "assets/images/proyectos/ifi-mrl.webp",
     "text": {
       "es": "Formé parte del área de propulsión y posteriormente la lideré. Coordiné decisiones y tareas de manufactura, desde diseño CAD hasta fabricación de piezas de acero y aluminio mediante torno y CNC.",
       "en": "I joined the propulsion area and later led it. I coordinated manufacturing decisions and tasks, from CAD design to producing steel and aluminum components using lathe and CNC machining."
@@ -537,10 +532,10 @@ const CAREER = [
   {
     "id": "fsae",
     "title": "FSAE",
-    "color": "#ea9dae",
+    "color": "#f6957c",
     "motif": "lines",
     "icon": "car",
-    "image": "",
+    "image": "assets/images/proyectos/ifi-fsae.webp",
     "text": {
       "es": "Participé en el área de tren motriz del equipo de monoplaza del Tec de Monterrey, colaborando en piezas del sistema de frenos y en procesos de manufactura y soldadura.",
       "en": "I participated in the powertrain area of Tec de Monterrey’s formula-style race car team, contributing to brake-system components and manufacturing and welding processes."
@@ -558,9 +553,11 @@ const EXTRA = [
       "es": "IFI",
       "en": "IFI"
     },
-    "color": "#ea9dae",
+    "color": "#7877b5",
     "motif": "dots",
-    "icon": "rocket"
+    "icon": "rocket",
+    "background": "#dec9d8",
+    "accentInk": "#5f5e91"
   },
   {
     "id": "cv",
@@ -572,9 +569,11 @@ const EXTRA = [
       "es": "CV",
       "en": "CV"
     },
-    "color": "#c6c954",
+    "color": "#b3b06e",
     "motif": "lines",
-    "icon": "document"
+    "icon": "document",
+    "background": "#f0d095",
+    "accentInk": "#656135"
   },
   {
     "id": "contacto",
@@ -586,22 +585,24 @@ const EXTRA = [
       "es": "Contacto",
       "en": "Contact"
     },
-    "color": "#f99256",
+    "color": "#f6957c",
     "motif": "waves",
-    "icon": "envelope"
+    "icon": "envelope",
+    "background": "#dec9d8",
+    "accentInk": "#934d3b"
   }
 ];
 const NAV_ITEMS = [...PROJECTS,...EXTRA];
 // La foto permanece vinculada a su proyecto, aunque cambie el orden de la rueda.
 const WHEEL_PHOTOS = Object.fromEntries(NAV_ITEMS.map((item,i)=>[item.id, `assets/images/rueda/${i+1}.webp`]));
-const WHEEL_ORDER = ['silicon-photonics','biomimetica','thermomigration','motores-de-ideas','cv','camara-vacio','nanotubos','ternium','carrera','contacto'];
+const WHEEL_ORDER = ['silicon-photonics','biomimetica','thermomigration','motores-de-ideas','cv','camara-vacio','nanotubos','optimizacion','carrera','contacto'];
 const ITEMS = WHEEL_ORDER.map(id=>NAV_ITEMS.find(item=>item.id===id));
 const WHEEL_LABELS = {
   'silicon-photonics':pair('SP','SP'), 'thermomigration':pair('TM','TM'),
   'cv':pair('CV','CV'), 'carrera':pair('IFI','IFI'), 'nanotubos':pair('CNT','CNT'),
   'biomimetica':pair('Biomimética','Biomimetics'),
   'motores-de-ideas':pair('Motores de Ideas','Motores de Ideas'),
-  'camara-vacio':pair('Vacío','Vacuum'), 'ternium':pair('Ternium','Ternium'),
+  'camara-vacio':pair('Vacío','Vacuum'), 'optimizacion':pair('Optimización','Optimization'),
   'contacto':pair('Contacto','Contact')
 };
 const TAB_LABELS = {
@@ -728,8 +729,8 @@ function icon(name) {
   return `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${paths[name]||paths.spark}</svg>`;
 }
 function navigation() {
-  const links=[{id:'inicio',short:COPY.home,color:'#ffec8e'},...NAV_ITEMS];
-  $('#navigation').innerHTML=links.map(item=>`<a class="folder-tab" href="#${item.id}" style="--tab:${item.color}" ${route===item.id?'aria-current="page"':''} aria-label="${esc(t(item.title||item.short))}" data-tooltip="${esc(t(item.title||item.short))}">${esc(t(TAB_LABELS[item.id]||item.short))}</a>`).join('');
+  const links=[{id:'inicio',short:COPY.home,color:'#c8c6bd'},...NAV_ITEMS];
+  $('#navigation').innerHTML=links.map(item=>`<a class="folder-tab" href="#${item.id}" style="--tab:${item.color};--tab-ink:${['#c134a3','#5e6daf','#8a6cad','#7877b5'].includes(item.color)?'#fffbee':'#29272d'}" ${route===item.id?'aria-current="page"':''} aria-label="${esc(t(item.title||item.short))}" data-tooltip="${esc(t(item.title||item.short))}">${esc(t(TAB_LABELS[item.id]||item.short))}</a>`).join('');
 }
 function home() {
   return `<section class="home page-enter" aria-labelledby="home-title">
@@ -751,15 +752,36 @@ function home() {
   </section>`;
 }
 function breadcrumb(label) {return `<div class="breadcrumb"><a href="#inicio">${c('home')}</a><span>/ ${esc(label)}</span></div>`;}
-function sheet(content,{background='#ecebd7',font='Beautiful Maples',motif='dots'}={}) {
-  return `<article class="project-page page-enter" data-motif="${motif}" style="--project-bg:${background};--project-font:'${font}'"><div class="project-sheet">${content}</div></article>`;
+const BUTTERFLIES = {
+  morpho:{name:'Morpho portis thamyris',src:'assets/images/mariposas/morpho.png'},
+  agrias:{name:'Agrias narcissus',src:'assets/images/mariposas/agrias.png'},
+  prepona:{name:'Prepona laertes',sheet:2,box:'115 100 435 390'},
+  colotis:{name:'Colotis pleione',sheet:2,box:'675 130 315 235'}
+};
+const PROJECT_STICKERS = {
+  'silicon-photonics':['morpho','prepona'], 'thermomigration':['prepona','colotis'],
+  'biomimetica':['agrias','morpho'], 'optimizacion':['colotis','agrias'],
+  'camara-vacio':['morpho','colotis'], 'nanotubos':['prepona','agrias'],
+  'motores-de-ideas':['agrias','colotis'], 'carrera':['morpho','prepona']
+};
+function butterflyStickers(id) {
+  const picks=PROJECT_STICKERS[id]||[];
+  if(!picks.length)return '';
+  return `<aside class="butterfly-rail" aria-label="${lang==='es'?'Fotografías del museo':'Museum photographs'}">${picks.map((key,i)=>{
+    const b=BUTTERFLIES[key],credit=lang==='es'?'(Fotografía propia tomada en el NHM de Viena)':'(My photograph, taken at the NHM in Vienna)';
+    return `<button type="button" class="butterfly-sticker butterfly-${i}" data-butterfly data-tooltip="${esc(b.name+' · '+credit)}" aria-label="${esc(b.name+' · '+credit)}">${b.src?`<img src="${b.src}" alt="" draggable="false">`:`<svg viewBox="${b.box}" aria-hidden="true" focusable="false"><image href="assets/images/mariposas/atlas-${b.sheet}.png" width="1600" height="900"/></svg>`}<span class="butterfly-pin" aria-hidden="true"></span></button>`;
+  }).join('')}</aside>`;
+}
+
+function sheet(content,{background='#dec9d8',font='Beautiful Maples',motif='dots',color='#8a6cad',accentInk='#71528e'}={}) {
+  return `<article class="project-page page-enter" data-motif="${motif}" style="--project-bg:${background};--project-font:'${font}';--project-accent:${color};--accent-ink:${accentInk}">${butterflyStickers(route)}<div class="project-sheet">${content}</div></article>`;
 }
 function figure(item,src,caption=t(item.caption)||c('caption')) {return `<figure class="project-figure">${art(item,src)}${caption?`<figcaption>${esc(caption)}</figcaption>`:''}</figure>`;}
 const viewerPages=new Map();
 const galleryFrames=new Map();
 const noteDraft={name:'',message:''};
 function progressBlock() {
-  return `<section class="work-progress" aria-label="${lang==='es'?'Resultados en preparación':'Results in preparation'}"><div class="work-animation" aria-hidden="true"><svg viewBox="0 0 180 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path class="work-ground" d="M18 101h144"/><path class="work-rock" d="m61 98 10-30 28-7 23 17 7 20Z"/><path d="m71 68 15 14-6 16m19-37-1 18 24-1"/><g class="work-pickaxe"><path d="m97 57 35-38" stroke-width="7"/><path d="M112 16c17-2 31 6 37 20-13-7-22-10-37-20Z" fill="currentColor"/></g><g class="work-sparks"><path d="m51 57 3 8 8 3-8 3-3 8-3-8-8-3 8-3Zm91 11 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path d="m102 43 4-9m-34 9-4-8"/></g></svg></div><div><h2>${lang==='es'?'Resultados en preparación':'Results in preparation'}</h2><p>${lang==='es'?'Sigo trabajando en las mediciones y el análisis. Aquí compartiré los resultados cuando estén listos.':'I’m continuing the measurements and analysis. I’ll share the results here when they are ready.'}</p><span class="work-dots" aria-hidden="true"><i></i><i></i><i></i></span></div></section>`;
+  return `<section class="work-progress" aria-label="${lang==='es'?'Publicación en preparación':'Publication in preparation'}"><div class="work-animation" aria-hidden="true"><svg viewBox="0 0 180 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path class="work-ground" d="M18 101h144"/><path class="work-rock" d="m61 98 10-30 28-7 23 17 7 20Z"/><path d="m71 68 15 14-6 16m19-37-1 18 24-1"/><g class="work-pickaxe"><path d="m97 57 35-38" stroke-width="7"/><path d="M112 16c17-2 31 6 37 20-13-7-22-10-37-20Z" fill="currentColor"/></g><g class="work-sparks"><path d="m51 57 3 8 8 3-8 3-3 8-3-8-8-3 8-3Zm91 11 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path d="m102 43 4-9m-34 9-4-8"/></g></svg></div><div><h2>${lang==='es'?'Publicación en preparación':'Publication in preparation'}</h2><p>${lang==='es'?'Estoy trabajando en una publicación sobre esta investigación. Compartiré más información cuando esté disponible para su difusión.':'I’m working on a publication about this research. I’ll share more information when it is available for release.'}</p><span class="work-dots" aria-hidden="true"><i></i><i></i><i></i></span></div></section>`;
 }
 function documentPreview(doc) {
   const p=viewerPages.get(doc.id)||1,ready=doc.pages>0;
@@ -779,7 +801,7 @@ function project(item) {
   return sheet(`${breadcrumb(t(item.short))}<div class="eyebrow">${esc(t(item.family))}</div><h1 class="project-title">${esc(t(item.title))}</h1><p class="lead">${esc(t(item.lead))}</p><div class="project-tags">${t(item.tags).map(tag=>`<span>${esc(tag)}</span>`).join('')}</div><p>${esc(t(item.description))}</p>${visuals}<section class="text-section"><h2>${esc(t(item.processHeading))}</h2><p>${esc(t(item.process))}</p></section>${end}<nav class="project-siblings" aria-label="${c('projects')}"><a href="#inicio">${c('back')}</a><a href="#${next.id}">${esc(t(next.short))}</a></nav>`,item);
 }
 function career() {
-  return sheet(`${breadcrumb('IFI')}<div class="eyebrow">${lang==='es'?'Formación y proyectos de ingeniería':'Education and engineering projects'}</div><h1 class="project-title">${esc(t(EXTRA[0].title))}</h1><p class="lead">${c('careerLead')}</p><div class="career-grid">${CAREER.map(item=>`<section class="ticket-machine"><button class="career-button" data-ticket="${item.id}" aria-expanded="${ticketsOpen.has(item.id)}" aria-controls="ticket-${item.id}" style="--card-color:${item.color}">${art(item,item.image)}<h3>${esc(t(item.title))}</h3><small>${ticketsOpen.has(item.id)?c('closeTicket'):c('print')}</small></button><div class="print-slot" aria-hidden="true"></div><div class="ticket-output ${ticketsOpen.has(item.id)?'open':''}" id="ticket-${item.id}" ${ticketsOpen.has(item.id)?'':'inert aria-hidden="true"'}><div class="ticket-clip"><div class="ticket"><p>${esc(t(item.text))}</p><div class="ticket-barcode" aria-hidden="true"></div></div></div></div></section>`).join('')}</div>`,{background:'#efdce1',font:'Tuna',motif:'dots'});
+  return sheet(`${breadcrumb('IFI')}<div class="eyebrow">${lang==='es'?'Formación y proyectos de ingeniería':'Education and engineering projects'}</div><h1 class="project-title">${esc(t(EXTRA[0].title))}</h1><p class="lead">${c('careerLead')}</p><div class="career-grid">${CAREER.map(item=>`<section class="ticket-machine"><button class="career-button" data-ticket="${item.id}" aria-expanded="${ticketsOpen.has(item.id)}" aria-controls="ticket-${item.id}" style="--card-color:${item.color}">${art(item,item.image)}<h3>${esc(t(item.title))}</h3><small>${ticketsOpen.has(item.id)?c('closeTicket'):c('print')}</small></button><div class="print-slot" aria-hidden="true"></div><div class="ticket-output ${ticketsOpen.has(item.id)?'open':''}" id="ticket-${item.id}" ${ticketsOpen.has(item.id)?'':'inert aria-hidden="true"'}><div class="ticket-clip"><div class="ticket"><p>${esc(t(item.text))}</p><div class="ticket-barcode" aria-hidden="true"></div></div></div></div></section>`).join('')}</div>`,{...EXTRA[0],font:lang==='es'?'Georgia':'Tuna',motif:'dots'});
 }
 function cv() {
   const label=pair('Habilidades e idiomas','Skills and languages');
@@ -789,11 +811,11 @@ function cv() {
     <section class="cv-section"><h2>${lang==='es'?'Liderazgo y participación':'Leadership and involvement'}</h2><div class="cv-row"><time>${lang==='es'?'2024–actualidad':'2024–present'}</time><div><h3>Motores de Ideas</h3><p>${lang==='es'?'Fundadora y directora. Coordinación de más de 70 voluntarios y actividades para alrededor de 200 estudiantes.':'Founder and director. Coordination of 70+ volunteers and activities reaching around 200 students.'}</p></div></div><div class="cv-row"><time>2025–2026</time><div><h3>Monterrey Rocket Lab</h3><p>${lang==='es'?'Liderazgo del área de propulsión, planeación técnica y coordinación de manufactura.':'Propulsion team leadership, technical planning and manufacturing coordination.'}</p></div></div></section>
     <section class="cv-section"><h2>${esc(t(label))}</h2><p>Python · MATLAB · Julia · R · Excel · Tableau</p><p>SolidWorks · Fusion 360 · COMSOL · ANSYS</p><p>${lang==='es'?'Español nativo · Inglés C1 (TOEFL) · Francés A2':'Native Spanish · English C1 (TOEFL) · French A2'}</p></section>
     <section class="cv-section"><h2>${lang==='es'?'Reconocimientos':'Achievements'}</h2><p>${lang==='es'?'Primer lugar, Munters México Innovation Challenge (2024). Participación en HackMIT, Massachusetts Institute of Technology (2024).':'First place, Munters México Innovation Challenge (2024). HackMIT participant, Massachusetts Institute of Technology (2024).'}</p></section>
-    <div class="cv-pdf-actions"><a class="pill-button" href="${esc(CONFIG.cvPdf)}" target="_blank" rel="noopener">${lang==='es'?'Abrir CV completo en PDF':'Open full PDF résumé'}</a></div>`,{background:'#e8ebce',motif:'lines'});
+    <div class="cv-pdf-actions"><a class="pill-button" href="${esc(CONFIG.cvPdf)}" target="_blank" rel="noopener">${lang==='es'?'Abrir CV completo en PDF':'Open full PDF résumé'}</a></div>`,{...EXTRA[1],motif:'lines'});
 }
 function contact() {
   return sheet(`${breadcrumb(t(EXTRA[2].short))}<div class="eyebrow">${lang==='es'?'Conexiones y colaboraciones':'Connections and collaboration'}</div><h1 class="project-title">${esc(t(EXTRA[2].title))}</h1><p class="lead">${c('contactLead')}</p><div class="contact-links"><a href="${esc(CONFIG.linkedin)}" target="_blank" rel="noopener"><span class="social-icon">in</span><span>LinkedIn<small>Sofía Carolina Quintanilla Galindo</small></span></a><a href="mailto:${esc(CONFIG.email)}"><span class="social-icon">${icon('envelope')}</span><span>${lang==='es'?'Correo':'Email'}<small>${esc(CONFIG.email)}</small></span></a><a href="${esc(CONFIG.instagram)}" target="_blank" rel="noopener"><span class="social-icon">◎</span><span>Instagram<small>Motores de Ideas</small></span></a></div>
-    <section class="contact-note"><h2>${lang==='es'?'Déjame una nota':'Leave a note'}</h2><form id="note-form"><label for="note-name">${lang==='es'?'Tu nombre (opcional)':'Your name (optional)'}</label><input id="note-name" name="name" maxlength="100" autocomplete="name" value="${esc(noteDraft.name)}"><label for="note-message">${lang==='es'?'Tu mensaje':'Your message'}</label><textarea id="note-message" name="message" rows="4" maxlength="3000" required>${esc(noteDraft.message)}</textarea><div class="note-actions"><button type="submit" class="pill-button">${lang==='es'?'Abrir mi correo':'Open my email app'}</button><a class="text-button" id="gmail-compose" href="${esc(composeGmail())}" target="_blank" rel="noopener">${lang==='es'?'Abrir en Gmail':'Open in Gmail'}</a></div><p class="note-explanation">${lang==='es'?'Se abrirá un borrador con tu nota. Tú eliges cuándo enviarlo desde tu correo.':'A draft will open with your note. You decide when to send it from your email.'}</p></form></section>`,{background:'#f8e2ce',font:'Betty',motif:'waves'});
+    <section class="contact-note"><h2>${lang==='es'?'Déjame una nota':'Leave a note'}</h2><form id="note-form"><label for="note-name">${lang==='es'?'Tu nombre (opcional)':'Your name (optional)'}</label><input id="note-name" name="name" maxlength="100" autocomplete="name" value="${esc(noteDraft.name)}"><label for="note-message">${lang==='es'?'Tu mensaje':'Your message'}</label><textarea id="note-message" name="message" rows="4" maxlength="3000" required>${esc(noteDraft.message)}</textarea><div class="note-actions"><button type="submit" class="pill-button">${lang==='es'?'Abrir mi correo':'Open my email app'}</button><a class="text-button" id="gmail-compose" href="${esc(composeGmail())}" target="_blank" rel="noopener">${lang==='es'?'Abrir en Gmail':'Open in Gmail'}</a></div><p class="note-explanation">${lang==='es'?'Se abrirá un borrador con tu nota. Tú eliges cuándo enviarlo desde tu correo.':'A draft will open with your note. You decide when to send it from your email.'}</p></form></section>`,{...EXTRA[2],font:'Betty',motif:'waves'});
 }
 function noteBody(){return `${noteDraft.name?`${lang==='es'?'Nombre':'Name'}: ${noteDraft.name}\n\n`:''}${noteDraft.message}`;}
 function noteSubject(){return lang==='es'?'Nota desde tu portafolio':'A note from your portfolio';}
@@ -814,6 +836,7 @@ function render(moveFocus=false) {
 function selectProject(index,delta){
   const distance=delta??((index-selected+ITEMS.length*1.5)%ITEMS.length-ITEMS.length*.5);
   selected=(index+ITEMS.length)%ITEMS.length;turns-=distance*360/ITEMS.length;
+  if(distance)document.dispatchEvent(new CustomEvent('portfolio:reel-turn'));
   $('.reel-stage')?.style.setProperty('--turn',`${turns}deg`);
   document.querySelectorAll('[data-select]').forEach(el=>{const active=Number(el.dataset.select)===selected;el.setAttribute('aria-pressed',String(active));el.tabIndex=active?0:-1;});
   if($('.selected-title'))$('.selected-title').textContent=t(ITEMS[selected].title);
@@ -842,6 +865,7 @@ document.addEventListener('click',event=>{
   if(event.target.closest('.skip-link')){event.preventDefault();main.focus();return;}
   const language=event.target.closest('[data-lang]');if(language){lang=language.dataset.lang;storage.set('sofia-language',lang);$('#document-modal')?.remove();render();return;}
   const step=event.target.closest('[data-step]');if(step){const d=Number(step.dataset.step);selectProject(selected+d,d);hideTooltip();return;}
+  const butterfly=event.target.closest('[data-butterfly]');if(butterfly){showTooltip(butterfly);return;}
   const slot=event.target.closest('[data-select]');if(slot){if(document.body.classList.contains('formal'))location.hash=ITEMS[Number(slot.dataset.select)].id;else selectProject(Number(slot.dataset.select));hideTooltip();return;}
   if(event.target.closest('[data-turn-reel]')&&!document.body.classList.contains('formal')){selectProject(selected+1,1);hideTooltip();return;}
   const ticketButton=event.target.closest('[data-ticket]');if(ticketButton){const id=ticketButton.dataset.ticket,open=!ticketsOpen.has(id);open?ticketsOpen.add(id):ticketsOpen.delete(id);ticketButton.setAttribute('aria-expanded',String(open));$('small',ticketButton).textContent=open?c('closeTicket'):c('print');const out=document.getElementById(`ticket-${id}`);out.classList.toggle('open',open);out.inert=!open;out.setAttribute('aria-hidden',String(!open));return;}
